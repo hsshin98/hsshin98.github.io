@@ -1,14 +1,23 @@
-- title: Research Intern
-  institution: Google DeepMind
-  year: Summer 2024
-  description: Worked on large-scale vision models for open-vocabulary understanding.
+- institution: Google DeepMind
+  title: Student Researcher
+  location: Grenoble, France
+  year: Jun. 2026 – Nov. 2026
+  logo: deepmind.svg
+  work: Worked on agents for improving vision-language-action models.
+  mentors: "Mentors: Anurag Arnab and Cordelia Schmid"
 
-- title: Research Intern
-  institution: Naver AI Lab
-  year: Summer 2023
-  description: Developed diffusion-based methods for robotic control tasks.
+- institution: Kakao
+  title: Research Intern
+  location: Seongnam, Korea
+  year: Mar. 2026 – May 2026
+  logo: kakao.svg
+  work: Worked on video token compression in large vision-language models.
+  mentors: "Mentors: Jihwan Eom and Byungseok Roh"
 
-- title: Research Intern
-  institution: Microsoft Research Asia
-  year: Summer 2022
-  description: Explored novel view synthesis with correspondence-based approaches.
+- institution: NAVER AI Lab
+  title: Research Intern
+  location: Seongnam, Korea
+  year: Dec. 2024 – Jun. 2025
+  logo: naver.svg
+  work: Worked on exploring text-conditioned diffusion models for robotic control.
+  mentors: "Mentors: Taekyung Kim, Byeongho Heo, and Dongyoon Han"

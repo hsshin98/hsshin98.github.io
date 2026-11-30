@@ -31,18 +31,6 @@ layout: default
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
             cache_bust=true
           %}
-          {% if page.profile.subcaption or page.profile.caption %}
-            <div class="profile-letterbox-wrapper" style="display:none;">
-              {% if page.profile.subcaption %}
-                <div class="profile-subcaption"><em>{{ page.profile.subcaption }}</em></div>
-              {% endif %}
-              {% if page.profile.caption %}
-                <div class="profile-letterbox">
-                  {{ page.profile.caption }}
-                </div>
-              {% endif %}
-            </div>
-          {% endif %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>

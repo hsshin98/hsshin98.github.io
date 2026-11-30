@@ -2,12 +2,27 @@
   <table class="table table-sm table-borderless">
     {% for entry in site.data.experience %}
       <tr>
-        <td class="experience-year">{{ entry.year }}</td>
-        <td>
-          <span class="experience-title">{{ entry.title }}</span>,
-          <span class="experience-institution">{{ entry.institution }}</span>
-          {% if entry.description %}
-            <br><span class="experience-description">{{ entry.description }}</span>
+        <td class="experience-logo">
+          {% if entry.logo %}
+            <img src="{{ '/assets/img/logos/' | append: entry.logo | relative_url }}" alt="{{ entry.institution }} logo">
+          {% endif %}
+        </td>
+        <td class="experience-body">
+          <div class="experience-header">
+            <div class="experience-heading">
+              <span class="experience-institution">{{ entry.institution }}</span>,
+              <span class="experience-title">{{ entry.title }}</span>
+              {% if entry.location %}
+                <span class="experience-location">&middot; {{ entry.location }}</span>
+              {% endif %}
+            </div>
+            <span class="experience-year">{{ entry.year }}</span>
+          </div>
+          {% if entry.work %}
+            <div class="experience-description">{{ entry.work }}</div>
+          {% endif %}
+          {% if entry.mentors %}
+            <div class="experience-description">{{ entry.mentors }}</div>
           {% endif %}
         </td>
       </tr>
